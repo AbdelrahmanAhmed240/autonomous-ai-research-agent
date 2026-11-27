@@ -208,7 +208,7 @@ Designed for foundational knowledge and introductory explanations.
 
 according to the research query.
 
-## 🚀 Step 9: Live Demonstration / Research Queries
+## 🚀 Live Demonstration / Research Queries
 
 Test the agent on different research topics and observe how it autonomously selects appropriate tools based on the research requirements.
 
